@@ -1,4 +1,4 @@
-#Save this on the receiver end
+#Save this on the receiver end. MAKE SURE TO CHANGE START-PROCESS
 $listener = [System.Net.Sockets.TcpListener]::new(5050)
 $listener.Start()
 
