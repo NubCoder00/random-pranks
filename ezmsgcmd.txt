@@ -1,0 +1,4 @@
+ez msg cmd but i will forgor:
+msg * /server:DESKTOP-ABC123 "ligma balls!"
+//how to find server name: hostname
+//how to find IP: ipconfig
