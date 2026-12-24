@@ -1,2 +1,1 @@
-just pc pranks make sure to use carefully
-most of these require reciever co-operation
+a pioneer of cmd, a prodigy of powershell
