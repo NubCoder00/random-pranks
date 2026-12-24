@@ -1,3 +1,4 @@
+::download and open should run this. Press ctrl+c to end.
 @echo off
 setlocal EnableDelayedExpansion
 color 0a
